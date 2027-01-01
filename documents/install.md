@@ -53,8 +53,8 @@ There is nothing to install: the emulator runs from its own folder.
 
 1. Unpack the Windows download into a folder, such as `C:\odyssey2`. Keep `odyssey2.exe` and `SDL3.dll` together.
 2. In that folder make the directories `roms` and, in it, `magnavox-odyssey2`. Copy the ROMs there : `roms.md`.
-3. Double-click `odyssey2.exe`. With no cartridge the picture is black : press F7 and choose one.
+3. Double-click `odyssey2.exe`. With no cartridge the picture is black : press Print Screen, and choose one with "Cartridge".
 
 ### Starting a game
 
-Press F7, and choose a cartridge's file. `usage.md` has the keys.
+Press Print Screen, and choose a cartridge's file with "Cartridge". `usage.md` has the keys.

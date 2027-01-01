@@ -4,7 +4,7 @@ It is a Magnavox Odyssey 2, or a Philips Videopac : an 8048 that does 358,000 or
 
 ## Playing
 
-1. Put a cartridge in, with F7. **With none there is only a black picture**, as the console has nothing built in.
+1. Put a cartridge in, with "Cartridge" in the menu (Print Screen). **With none there is only a black picture**, as the console has nothing built in.
 2. It says SELECT GAME. Press a number, usually **1**. Some have a letter, or ask something first.
 3. To start again, press the console's RESET button, which is **Delete**.
 
@@ -56,7 +56,7 @@ It needs a C compiler, CMake and SDL3. `build/odyssey2 --help` lists the options
 
 ## Cartridges
 
-F7 lists them. RETURN starts one. A letter goes to the next name that starts with it. ESC closes the list. They are plain copies of the ROM, `.bin` or `.rom`. A file in red isn't one, and it says why.
+"Cartridge", in the menu, lists them. RETURN starts one. A letter goes to the next name that starts with it. ESC closes the list. They are plain copies of the ROM, `.bin` or `.rom`. A file in red isn't one, and it says why.
 
 It looks in `/software/magnavox-odyssey2` first. The last one chosen here is in again the next time, until "Take it out".
 
@@ -64,10 +64,10 @@ It looks in `/software/magnavox-odyssey2` first. The last one chosen here is in 
 
 | | |
 | --- | --- |
-| Print Screen, F10 | The menu |
-| F7 | The cartridges |
+| Print Screen | The menu |
 | Delete | The console's RESET button |
 | Scroll Lock | The debugger |
+| Ctrl-F12 | Turbo : as fast as it will go, and back to normal |
 | Ctrl-Escape | Restart, as if it was turned off and on |
 
 ## The menu
