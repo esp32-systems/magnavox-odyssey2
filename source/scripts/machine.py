@@ -24,7 +24,7 @@ ROMS = "magnavox-odyssey2"
 HAS = "try sound network profile regs load"
 REGISTERS = [ "A","PSW","PC","T","P1","P2" ]
 FLAGS = ("PSW","CAFB----")
-START_DIRECTORY = "/magnavox-odyssey2"
+START_DIRECTORY = "/software/magnavox-odyssey2"
 LOAD_AT = None
 
 def Cartridge(link):

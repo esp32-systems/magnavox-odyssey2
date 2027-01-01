@@ -58,7 +58,7 @@ It needs a C compiler, CMake and SDL3. `build/odyssey2 --help` lists the options
 
 F7 lists them. RETURN starts one. A letter goes to the next name that starts with it. ESC closes the list. They are plain copies of the ROM, `.bin` or `.rom`. A file in red isn't one, and it says why.
 
-It looks in `/magnavox-odyssey2` first. The last one chosen here is in again the next time, until "Take it out".
+It looks in `/software/magnavox-odyssey2` first. The last one chosen here is in again the next time, until "Take it out".
 
 ## The emulator's own keys
 
@@ -72,7 +72,7 @@ It looks in `/magnavox-odyssey2` first. The last one chosen here is in again the
 
 ## The menu
 
-Arrow keys move and change, and RETURN chooses. The console stops while it is open. What you choose is kept in `odyssey2.cfg`, which is in `/magnavox-odyssey2` on the board.
+Arrow keys move and change, and RETURN chooses. The console stops while it is open. What you choose is kept in `odyssey2.cfg`, which is in `/software/magnavox-odyssey2` on the board.
 
 - **Console** : which it is. It turns off and on when this changes. The C52 is missed out if there is no ROM for it.
 - **Speed** : of everything. It isn't kept.
