@@ -9,7 +9,7 @@
 # *******************************************************************************************
 # *******************************************************************************************
 
-CFLAGS = -O2 -Wall -Werror -Wno-unused-function -DRUNTIME -I../include -I../../common/include
+CFLAGS = -O2 -Wall -Werror -Wno-unused-function -DRUNTIME -I../include -I../../../shared/systems/common/include
 SOURCES = harness.c ../src/cpu_state.c ../src/cpu_disassemble.c
 
 test: build/harness
