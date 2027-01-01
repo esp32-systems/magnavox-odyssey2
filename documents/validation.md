@@ -15,7 +15,7 @@ The 8048's own (`make -C source/components/cpu8048/test`) : 286,187 checks, none
 | After 360 fields, before any key | 131 of 133 | The other two, Killer Bees and Tutankham, were 99.99% |
 | After 700, with 1 pressed, and a joystick moved | 77 of 133 | In the others what is moving, or chosen by chance, wasn't the same |
 
-@@PAL@@
+As a G7000, after 360 fields, 132 of 133 were the same. Tutankham was 99.99%.
 
 ## Programs
 
@@ -25,8 +25,8 @@ On the Odyssey 2, the European versions of Frogger, Red Baron and Tutankham have
 
 ## On Windows
 
-@@WINE@@
+It was run with Wine. Atlantis, K.C. Munchkin, Popeye and UFO, with keys pressed and a joystick moved, had the same picture as on Linux, dot for dot.
 
 ## On the board
 
-@@BOARD@@
+Full speed : 59.8 fields a second as an Odyssey 2, and 49.7 as a G7000. Flat out, with K.C. Munchkin in, it did 162 fields a second, 2.7 times real speed, and as a G7000 323. K.C. Munchkin and the European Frogger were started there.
