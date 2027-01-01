@@ -1,0 +1,17 @@
+Options :
+  -console <name>  odyssey2, g7000 or c52 : America's, or Europe's
+  -start <path>    a cartridge on the storage
+  -cart <file>     the same, from the PC (-load does it too)
+  -load <f>@<addr> a binary file, put in memory at that address (hex)
+  -speed <n>       run at n times the speed, 0.25 to 16 ; 0 is flat out
+  -mute            no sound
+  -hold <k>@<a>-<b> hold a switch from a to b milliseconds : 1U, 2F, K5 ...
+  -frames <n>      run for n frames, then close
+  -screenshot <f>  save the display (a PPM file) when it closes
+  -dump <f>        save the program, and after it the chips' memory
+  -samples <f>     save the sound : 16 bit samples, two channels, 48000Hz
+
+Print Screen or F10 is the menu, F7 the cartridges, and Scroll Lock the debugger.
+Delete is the console's RESET, and Ctrl-Escape turns it off and on. The keyboard is
+the console's. The joysticks are the arrows and Ctrl, and the numeric keypad's 8 4
+6 2 and 0.
