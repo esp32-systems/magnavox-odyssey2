@@ -11,7 +11,7 @@ Options :
   -dump <f>        save the program, and after it the chips' memory
   -samples <f>     save the sound : 16 bit samples, two channels, 48000Hz
 
-Print Screen or F10 is the menu, F7 the cartridges, and Scroll Lock the debugger.
+Ctrl-F11 is the menu, and Scroll Lock the debugger.
 Delete is the console's RESET, and Ctrl-Escape turns it off and on. The keyboard is
 the console's. The joysticks are the arrows and Ctrl, and the numeric keypad's 8 4
 6 2 and 0.
