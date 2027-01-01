@@ -43,6 +43,7 @@ It needs a C compiler, CMake and SDL3. `build/odyssey2 --help` lists the options
 
 | | |
 | --- | --- |
+| `<file>` | Start this file, from anywhere on the PC. It can be before or after the options |
 | `-console <name>` | `odyssey2`, `g7000` or `c52` |
 | `-start <file>` | A cartridge on the storage |
 | `-cart <file>` | The same, from anywhere on the PC. `-load` does it too |
